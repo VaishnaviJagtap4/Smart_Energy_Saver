@@ -1,0 +1,16 @@
+Java migration run steps
+========================
+
+1. Compile the Java app:
+   javac -d java-app\classes java-app\src\com\smartenergysaver\Main.java
+
+2. Run the server:
+   java -cp java-app\classes com.smartenergysaver.Main 8080
+
+3. Open the dashboard:
+   http://localhost:8080
+
+4. API endpoints:
+   - GET /status
+   - POST /toggle
+   - GET /camera-frame
